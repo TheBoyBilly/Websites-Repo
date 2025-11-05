@@ -1,0 +1,25 @@
+body {
+  box-sizing: border-box;
+  background-color: white;
+}
+
+#firstGetStartedBtn {
+   background-color: purple;
+   color: white;
+   padding: 7px 5px 5px 7px;
+   border-radius: 5px;
+   border: none;
+}
+
+.hamburger {
+  float: right;
+  margin-top: -25px;
+}
+
+.nav-links {
+  display: none;
+}
+
+.nav-links.active {
+  display: block;
+}
